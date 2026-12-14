@@ -35,7 +35,7 @@ This repository is a companion for learning — not the TayJava production backe
 | Port | `8080` |
 | Demo user (master) | `an.student` / `demo1234` |
 | License | MIT |
-| Branch map | `blogs/java/spring-security/lab-samples-map.md` (TayJava blogs workspace) |
+| Branch map | `docs/blogs/java/spring-security/lab-samples-map.md` (TayJava blogs workspace) |
 
 ## This branch
 
@@ -62,7 +62,7 @@ This repository is a companion for learning — not the TayJava production backe
 
 ## Lesson → branch (project line)
 
-See the full Parent→Branch map in `blogs/java/spring-security/lab-samples-map.md`. Highlights:
+See the full Parent→Branch map in `docs/blogs/java/spring-security/lab-samples-map.md`. Highlights:
 
 | Lesson | Branch |
 |--------|--------|
